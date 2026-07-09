@@ -3,3 +3,4 @@ Topic : Calculate the total cost of 3 different items. Add a discount of 10% if 
 create a function which adds cost of 3 items and add a discount of 10%
 function has been succesfully added
 trying to get pull shark badge
+now this is second time i am going to do
